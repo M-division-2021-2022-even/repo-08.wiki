@@ -3,7 +3,7 @@
 
 |SI.NO|                 Questions                    |                    Answer                      |Objective / Function / Constraint |
 |-----|----------------------------------------------|------------------------------------------------|----------------------------------|
-|1|Should the clock be automatic or semiautomatic|The clock should be automatic|Objective|
+|1|Should the clock be automatic or semiautomatic|The clock should be semi automatic|Objective|
 |2|Should the clock be wall mounted or portable|The clock should be wall mounted|Objective|
 |3|Should the clock be user friendly|yes|Objective|
 |4|Should the clock be light weight or heavy|light weight|Objective|
@@ -40,7 +40,7 @@
 ### Table 3:Objectives Identified
 |SI.NO|              Objectives                 |
 |-----|-----------------------------------------|
-|1|Clock should be Automatic|
+|1|Clock should be semi Automatic|
 |2|Clock should be light weight and wall mounted|
 |3|Clock must  be user friendly|
 |4|The Clock must display accurate and correct time|
@@ -48,8 +48,7 @@
 |6|The clock must be attractive|
 
 ## Problem Definition version 1.1:-
-Design a Automatic clock, which is  able to display accurate and correct time  and should be unique 
-and it should be wall mounted, attractive and user friendly.
+
 
 
 # 1.4 Identify Constraints
