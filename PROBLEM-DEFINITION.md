@@ -65,7 +65,6 @@ should be wall mounted, attractive  and user friendly.The Budget of the should b
 
 
 # 1.5 Establish Functions
-### Table 5:Identified Functions
 |SI.NO|               Functions                   |
 |-----|-------------------------------------------|
 |1|The clock should display day|
