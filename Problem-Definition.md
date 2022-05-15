@@ -19,8 +19,8 @@
 |14|at what time span do you need the clock|Deliver it within 3 months|Constraint|
 |15|what should be the weight of the clock|Less than 3.5 kgs|Constraint|
 |16|what should be the size of the clock|1ftx1ftx1ft|Constaint|
-|17|Do you want the clock to display time in 12hr 0r 24hr cycle|12hr|Constraint|
-|18|Hpw long should the clock run|24/7|Constraint|
+|17|Do you want the clock to display time in 12hr or 24hr cycle|12hr|Constraint|
+|18|How long should the clock run|24/7|Constraint|
 |19|Do you need simple or unique clock|Unique clock|Objective|
 
 
