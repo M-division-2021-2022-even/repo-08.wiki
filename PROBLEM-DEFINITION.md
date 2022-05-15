@@ -2,36 +2,36 @@
 
 |SI.NO|                 Questions                    |                    Answer                      |Objective / Function / Constraint |
 |-----|----------------------------------------------|------------------------------------------------|----------------------------------|
-|1|Should the clock be automatic or semiautomatic The clock should be semi automatic|Objective|
-|2|Should the clock be wall mounted or portable|The clock should be wall mounted|Objective|
-|3|Should the clock be user friendly|yes|Objective|
-|4|Should the clock be light weight or heavy|light weight|Objective|
-|5|Do you need any lightings in the clock|The clock must be attractive|Objective|
-|6|At what speed the clock must display time|Accurate and correct time|Objective|
-|7|Do you want to display day,date,month and year|Display only Day|Function|
-|8|Should the clock be anlogue and digital|Digital|Function|
-|9|Which type of display do you want|innovative and attractive|Function|
-|10|Do you need alarm or timer in clock|Yes an alarm only|Function|
-|11|Do you want the clock to play music after each hour| yes|Function|
-|12| Do you need the clock to run with electric power or battery|Battery|Function|
-|13|what should be the budget of the clock|Rs 3000|Constraint|
-|14|at what time span do you need the clock|Deliver it within 3 months|Constraint|
-|15|what should be the weight of the clock|Less than 3.5 kgs|Constraint|
+|1|Should the clock be automatic or semiautomatic| The clock should be semi automatic| Objective|
+|2|Should the clock be wall mounted or portable| The clock should be wall mounted| Objective|
+|3|Should the clock be user friendly| yes| Objective|
+|4|Should the clock be light weight or heavy| light weight| Objective|
+|5|Do you need any lightings in the clock| The clock must be attractive| Objective|
+|6|At what speed the clock must display time| Accurate and correct time| Objective|
+|7|Do you want to display day, date, month and year| Display only Day| Function|
+|8|Should the clock be analog and digital| Digital| Function|
+|9|Which type of display do you want| innovative and attractive| Function|
+|10|Do you need alarm or timer in clock| Yes an alarm only| Function|
+|11|Do you want the clock to play music after each hour| yes| Function|
+|12| Do you need the clock to run with electric power or battery| Battery| Function|
+|13|what should be the budget of the clock| Rs 3000|Constraint|
+|14|at what time span do you need the clock| Deliver it within 3 months| Constraint|
+|15|what should be the weight of the clock| Less than 3.5 kgs| Constraint|
 |16|what should be the size of the clock|1ftx1ftx1ft|Constaint|
 |17|Do you want the clock to display time in 12hr or 24hr cycle|12hr|Constraint|
 |18|How long should the clock run|24/7|Constraint|
-|19|Do you need simple or unique clock|Unique clock|Objective|
+|19|Do you need simple or unique clock| Unique clock| Objective|
 
 
  Basic Survey and Requirements
 |SI.NO|             Observation from surveys             |                   Requirements                     |
 |-----|--------------------------------------------------|----------------------------------------------------|
 |1|Weight of machine| It should be light weight and less than 3.5kgs|
-|2|display format and music after each hr|12  hrs and should play music after each hr|
+|2|display format and music after each hr|12  hours and should play music after each hour|
 |3|Cost|Clock should be built within the given Budget|
-|4|How long should the clock run|It should run 24/7 and must have an alarm in it|
-|5|Materials to be used|Materials should be of good quality and light weight|
-|6| clock Type| The clock should be Digital,unique and automatic|
+|4|How long should the clock run| It should run 24/7 and must have an alarm in it|
+|5|Materials to be used| Materials should be of good quality and light weight|
+|6| clock Type| The clock should be Digital, unique and automatic|
 
 
 # 1.3 Identifying Client's Objectives
@@ -60,8 +60,7 @@
 
 
 ## Problem definition version 1.2:-
-Design a Automatic clock,Which is able to display accurate and correct time and should be unique and it
-should be wall mounted, attractive  and user friendly.The Budget of the should be Rs.3000 and should be less than 3.5 kgs and should be of size 1ftx1ftx1ft and must run 24/7 in 12 hour cycle.
+Design an Automated clock, Which will display the exact and correct time and should be unique, it has to be wall mounted, attractive  and user friendly. The Budget of the clock should be Rs.3000, less than 3.5 kgs and should be of size 1ftx1ftx1ft and must run 24/7 in 12 hour cycle. And expected to be delivered in three months.
 
 
 # 1.5 Establish Functions
@@ -76,8 +75,8 @@ should be wall mounted, attractive  and user friendly.The Budget of the should b
 
 
 ## Problem Definition version 1.3:-
-Design a Automatic clock, Which is able to display accurate and correct time and  should be unique and it should be wall mounted , attractive and user friendly.The Budget of the clock should be Rs.3000 and should be less than 3.5 kgs and should be of size 1ftx1ftx1ft and must run 24/7 in 12 hour cycle.
-The clock should display day and should be digital,It must be innovative , attractive and must have an alarm in it .It must play music after each hour and run with battery.
+Design a Automatic clock, Which will display accurate and correct time and  should be unique and it should be wall mounted , attractive and user friendly. The Budget of the clock should be Rs.3000, below 3.5 kgs , size of 1ftx1ftx1ft and should work 24/7 hours within a 12 hours cycle.
+The clock should display day and should be digital, innovative , attractive and must have an alarm on it .It must play music after each hour and must run on battery.
 
 
 
