@@ -1,9 +1,8 @@
 # 1.1 Question and Answer
-### Table 1:Questions and answers
 
 |SI.NO|                 Questions                    |                    Answer                      |Objective / Function / Constraint |
 |-----|----------------------------------------------|------------------------------------------------|----------------------------------|
-|1|Should the clock be automatic or semiautomatic|The clock should be semi automatic|Objective|
+|1|Should the clock be automatic or semiautomatic The clock should be semi automatic|Objective|
 |2|Should the clock be wall mounted or portable|The clock should be wall mounted|Objective|
 |3|Should the clock be user friendly|yes|Objective|
 |4|Should the clock be light weight or heavy|light weight|Objective|
@@ -24,8 +23,7 @@
 |19|Do you need simple or unique clock|Unique clock|Objective|
 
 
-# 1.2 Basic Survey and Requirements
-### Table 2:Observation from a literature survey
+ Basic Survey and Requirements
 |SI.NO|             Observation from surveys             |                   Requirements                     |
 |-----|--------------------------------------------------|----------------------------------------------------|
 |1|Weight of machine| It should be light weight and less than 3.5kgs|
@@ -37,7 +35,6 @@
 
 
 # 1.3 Identifying Client's Objectives
-### Table 3:Objectives Identified
 |SI.NO|              Objectives                 |
 |-----|-----------------------------------------|
 |1|Clock should be semi Automatic|
@@ -52,7 +49,6 @@
 
 
 # 1.4 Identify Constraints
-### Table 4: Identified Constraints
 |SI.NO|            Constraints                   |
 |-----|------------------------------------------|
 |1|Budget of Clock should be Rs.3000|
