@@ -35,16 +35,16 @@ Mechanism: It work by DS1302 to keep real time and servo is independently contro
 LINK/SOURCE : https://youtu.be/ErrOBWfkndw
 
 
-HOW DOES IT WORK : 
-
-
+HOW DOES IT WORK : It works on the principle of gear mechanism by which we can determine the time accordingly.
 
 
 IMAGE : 
 ![image](https://user-images.githubusercontent.com/105168395/168487413-e42f46e8-cc8c-4de5-8075-9273054ff0fe.png)
 
 
-COMPONENTS:
+COMPONENTS: Arduino mega, stepper motor, gears, wires, stepper motor driver.
+
+MECHANISM: It works on the principle of gears mechanism where there are 4 gears meshed with each other and those gears are driven by stepper motor run by arduino mega 2560.
 
 
 
