@@ -29,7 +29,7 @@
 |SI.NO|             Observation from surveys             |                   Requirements                     |
 |-----|--------------------------------------------------|----------------------------------------------------|
 |1|Weight of machine| It should be light weight and less than 3.5kgs|
-|2|No of hrs to be displayed by the clock|12  hrs and should play music after each hr|
+|2|display format and music after each hr|12  hrs and should play music after each hr|
 |3|Cost|Clock should be built within the given Budget|
 |4|How long should the clock run|It should run 24/7 and must have an alarm in it|
 |5|Materials to be used|Materials should be of good quality and light weight|
