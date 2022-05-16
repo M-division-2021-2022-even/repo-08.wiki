@@ -38,8 +38,8 @@ Components: Arduino Uno, DS1302 Clock Module, 2 X PCA9685 16CH Servo Drivers, 28
 Mechanism: It work by DS1302 to keep real time and servo is independently controlled using two PCA9685 16 channel servo drivers to expand the Arduino's PWM IQ over the 12C interface.
 
 
-#BF
-2. TITLE : 3D Printed Mechanical clock
+# BF
+# 2. TITLE : 3D Printed Mechanical clock
 
 
 
@@ -62,30 +62,8 @@ COMPONENTS: Arduino mega, stepper motor, gears, wires, stepper motor driver.
 
 MECHANISM: It works on the principle of gears mechanism where there are 4 gears meshed with each other and those gears are driven by stepper motor run by arduino mega 2560.
 
-Pertinent Information -AK
-Gear clock
-A 3D printed clock driven by a single stepper motor using gears to separate hours, minutes and seconds.
 
-Links-
-https://www.hackster.io/john-bradnam/gear-clock-346127
-
-https://youtu.be/sqGwIec4I80
-
-Working-
-Mechanical clock technology preceded quartz movements by nearly a thousand years. Unlike their digital and quartz counterparts, mechanical clocks don’t depend on a battery to keep time. Instead, they harness the energy stored in a wound spring. This is why all mechanical clocks must be wound to continuously keep accurate time.
-
-Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial.
-
-The final element in the escapement is the oscillator, which is usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.
-
-image
-
-Components-
-1:ArDuino Nano RE 2:ULN2003 Stepper modor driver board 3:28BYJ-48 Stepper motor 4:PCBgogo custom .
-
-
-
-
+# pertinant gathering information-MS
 # Bodet Digital Flip Clock
 ## Introduction
 ### Bodet digital flip clock is a rebuilt modification of Hackaday atomic clock by a sweddish clock maker.The clock displays days and months in sweddish language.
@@ -101,6 +79,8 @@ Ex:-Tisdag = tuesday,Mars=March.
 1>Month.
 2>year.
 3>Date
+4>Time
+
 ![image](https://user-images.githubusercontent.com/105120281/168544291-9816d7ef-c8d5-4908-83a7-4c9b65ba9142.png)
 
 ##  LINK/SOURCE:-
@@ -110,9 +90,9 @@ Ex:-Tisdag = tuesday,Mars=March.
 
 ##  Working:-
 ### 1>Electric driving motor drives the gears where every minute displays depending on attachment of coils.It can also run accordingly to 12hr and 24hr.
-2>Ardduino gives signals every minute to function according to the program.
-3>Two alkaline batteries for leap year function
-4>Slit contact decides when the Dc motor should run.
+### 2>Ardduino gives signals every minute to function according to the program.
+### 3>Two alkaline batteries for leap year function
+### 4>Slit contact decides when the Dc motor should run.
 
 ## Components:-
 ### Electric driving motor,Arduino mega 2560,volt regulator,potentiometer,two alkaline batteries ,gears,slips,sensor or switch,Red,green and black wire.
@@ -124,6 +104,28 @@ Ex:-Tisdag = tuesday,Mars=March.
 ### 
 ![image](https://user-images.githubusercontent.com/105120281/168577590-7fae73a6-aaea-4f0b-9a79-9ee143b1e2cd.png)
 
+![image](https://user-images.githubusercontent.com/105120281/168585733-a06a3826-45bc-4eb5-ba79-dca98dbd78a0.png)
 
+# Pertinent Information -AK
+# Gear clock
+## A 3D printed clock driven by a single stepper motor using gears to separate hours, minutes and seconds.
+
+Links-
+https://www.hackster.io/john-bradnam/gear-clock-346127
+
+https://youtu.be/sqGwIec4I80
+
+Working-
+Mechanical clock technology preceded quartz movements by nearly a thousand years. Unlike their digital and quartz counterparts, mechanical clocks don’t depend on a battery to keep time. Instead, they harness the energy stored in a wound spring. This is why all mechanical clocks must be wound to continuously keep accurate time.
+
+Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial.
+
+The final element in the escapement is the oscillator, which is usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.
+
+![image](https://user-images.githubusercontent.com/105120281/168586969-f270c74d-0cb2-4bc2-9f29-ff37ab1f2be0.png)
+
+
+Components-
+1:ArDuino Nano RE 2:ULN2003 Stepper modor driver board 3:28BYJ-48 Stepper motor 4:PCBgogo custom PCB.
 
 
