@@ -45,6 +45,7 @@
 |6|The clock must be attractive|
 
 ## Problem Definition version 1.1:-
+Design a semi-automatic user friendly clock which is light weight and should be wall mounted. The clock should display accurate and correct time and the clock should be unique and attractive.
 
 
 
@@ -60,7 +61,7 @@
 
 
 ## Problem definition version 1.2:-
-Design an Automated clock, Which will display the exact and correct time and should be unique, it has to be wall mounted, attractive  and user friendly. The Budget of the clock should be Rs.3000, less than 3.5 kgs and should be of size 1ftx1ftx1ft and must run 24/7 in 12 hour cycle. And expected to be delivered in three months.
+Design an semi-Automatic clock, Which will display the exact and correct time and should be unique, it has to be wall mounted, attractive  and user friendly. The Budget of the clock should be Rs.3000, less than 3.5 kgs and should be of size 1ftx1ftx1ft and must run 24/7 in 12 hour cycle. And expected to be delivered in three months.
 
 
 # 1.5 Establish Functions
@@ -75,7 +76,7 @@ Design an Automated clock, Which will display the exact and correct time and sho
 
 
 ## Problem Definition version 1.3:-
-Design a Automatic clock, Which will display accurate and correct time and  should be unique and it should be wall mounted , attractive and user friendly. The Budget of the clock should be Rs.3000, below 3.5 kgs , size of 1ftx1ftx1ft and should work 24/7 hours within a 12 hours cycle.
+Design a semi-Automatic clock, Which will display accurate and correct time and  should be unique and it should be wall mounted , attractive and user friendly. The Budget of the clock should be Rs.3000, below 3.5 kgs , size of 1ftx1ftx1ft and should work 24/7 hours within a 12 hours cycle.
 The clock should display day and should be digital, innovative , attractive and must have an alarm on it .It must play music after each hour and must run on battery.
 
 
