@@ -90,7 +90,7 @@ Ex:-Tisdag = tuesday,Mars=March.
 
 ##  Working:-
 ### 1>Electric driving motor drives the gears where every minute displays depending on attachment of coils.It can also run accordingly to 12hr and 24hr.
-### 2>Ardduino gives signals every minute to function according to the program.
+### 2>Arduino gives signals every minute to function according to the program.
 ### 3>Two alkaline batteries for leap year function
 ### 4>Slit contact decides when the Dc motor should run.
 
