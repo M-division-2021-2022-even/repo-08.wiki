@@ -23,7 +23,7 @@
 |19|Do you need simple or unique clock| Unique clock| Objective|
 
 
- Basic Survey and Requirements
+# 1.2 Basic Survey and Requirements
 |SI.NO|             Observation from surveys             |                   Requirements                     |
 |-----|--------------------------------------------------|----------------------------------------------------|
 |1|Weight of machine| It should be light weight and less than 3.5kgs|
