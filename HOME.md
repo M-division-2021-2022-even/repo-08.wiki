@@ -122,6 +122,7 @@ Ex:-Tisdag = tuesday,Mars=March.
 
 ## Modifications:-
 ### 
+![image](https://user-images.githubusercontent.com/105120281/168577590-7fae73a6-aaea-4f0b-9a79-9ee143b1e2cd.png)
 
 
 
