@@ -8,7 +8,8 @@
 |3.|Meghana.B.Sonar|01fe21bee057|1345|01fe21bee057@kletech.ac.in|
 |4.|Ansh kumar singh|01fe21bee058|1346|01fe21bee@kletech.ac.in|
 
-## PERTINENT INFORMATION
+## PERTINENT INFORMATION-PU
+
 
 
 1.Title:7Segment Display Clock
@@ -37,7 +38,7 @@ Components: Arduino Uno, DS1302 Clock Module, 2 X PCA9685 16CH Servo Drivers, 28
 Mechanism: It work by DS1302 to keep real time and servo is independently controlled using two PCA9685 16 channel servo drivers to expand the Arduino's PWM IQ over the 12C interface.
 
 
-
+#BF
 2. TITLE : 3D Printed Mechanical clock
 
 
@@ -62,9 +63,32 @@ COMPONENTS: Arduino mega, stepper motor, gears, wires, stepper motor driver.
 MECHANISM: It works on the principle of gears mechanism where there are 4 gears meshed with each other and those gears are driven by stepper motor run by arduino mega 2560.
 
 
+# Bodet Digital Flip Clock
+## Introduction
+### Bodet digital flip clock is a rebuilt modification of Hackaday atomic clock by a sweddish clock maker.The clock displays days and months in sweddish language.
+Ex:-Tisdag = tuesday,Mars=March.
 
 
 
+![image](https://user-images.githubusercontent.com/105120281/168543546-24a7f3da-6c51-426c-9744-07b24c406387.png)
+
+
+## Featues:-
+### The clock displays following things:-
+1>Month.
+2>year.
+3>Date
+![image](https://user-images.githubusercontent.com/105120281/168544291-9816d7ef-c8d5-4908-83a7-4c9b65ba9142.png)
+
+### LINK/SOURCE:-
+https://youtu.be/CbLzjtOBNa4
+
+Working principle:It works on the principle of gears.Electric driving motor runs the gears.
+
+Working:-
+1>Electric driving motor drives the gears where every minute displays depending on attachment of coils.It can also run accordingly to 12hr and 24hr.
+2>Ardduino gives signals every minute to function according to the program.
+3>Two alkaline batteries for leap year function
 
 
 
