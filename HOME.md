@@ -62,6 +62,29 @@ COMPONENTS: Arduino mega, stepper motor, gears, wires, stepper motor driver.
 
 MECHANISM: It works on the principle of gears mechanism where there are 4 gears meshed with each other and those gears are driven by stepper motor run by arduino mega 2560.
 
+Pertinent Information -AK
+Gear clock
+A 3D printed clock driven by a single stepper motor using gears to separate hours, minutes and seconds.
+
+Links-
+https://www.hackster.io/john-bradnam/gear-clock-346127
+
+https://youtu.be/sqGwIec4I80
+
+Working-
+Mechanical clock technology preceded quartz movements by nearly a thousand years. Unlike their digital and quartz counterparts, mechanical clocks don’t depend on a battery to keep time. Instead, they harness the energy stored in a wound spring. This is why all mechanical clocks must be wound to continuously keep accurate time.
+
+Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial.
+
+The final element in the escapement is the oscillator, which is usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.
+
+image
+
+Components-
+1:ArDuino Nano RE 2:ULN2003 Stepper modor driver board 3:28BYJ-48 Stepper motor 4:PCBgogo custom .
+
+
+
 
 # Bodet Digital Flip Clock
 ## Introduction
@@ -80,15 +103,25 @@ Ex:-Tisdag = tuesday,Mars=March.
 3>Date
 ![image](https://user-images.githubusercontent.com/105120281/168544291-9816d7ef-c8d5-4908-83a7-4c9b65ba9142.png)
 
-### LINK/SOURCE:-
-https://youtu.be/CbLzjtOBNa4
+##  LINK/SOURCE:-
+### https://youtu.be/CbLzjtOBNa4
 
-Working principle:It works on the principle of gears.Electric driving motor runs the gears.
+## Working principle:It works on the principle of gears.Electric driving motor runs the gears.
 
-Working:-
-1>Electric driving motor drives the gears where every minute displays depending on attachment of coils.It can also run accordingly to 12hr and 24hr.
+### Working:-
+### 1>Electric driving motor drives the gears where every minute displays depending on attachment of coils.It can also run accordingly to 12hr and 24hr.
 2>Ardduino gives signals every minute to function according to the program.
 3>Two alkaline batteries for leap year function
+4>Slit contact decides when the Dc motor should run.
+
+## Components:-
+### Electric driving motor,Arduino mega 2560,volt regulator,potentiometer,two alkaline batteries ,gears,slips,sensor or switch,Red,green and black wire.
+
+##  Mechanism:-
+### The clock runs on the gear mechanism where each gear in the clock displays month ,date,day and time and Electric driving motors run the gears.
+
+## Modifications:-
+### 
 
 
 
