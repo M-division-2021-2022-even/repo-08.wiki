@@ -1,7 +1,53 @@
 ## Team Number - 08
 
 ***
-### Activity 01
+### _**Activity 01**_
 
-![merge_from_ofoct (2)](https://user-images.githubusercontent.com/105306383/169706338-e91c5a76-a35d-4f21-8c50-0259b41c4c47.jpg)
+| **SL.No.** | **Functions from User Perspective** | **Functions from Designer perspective** |
+|------------|-------------------------------------|-----------------------------------------|
+|      1     | Show time                           | Display hours                           |
+|      2     |                                     | Display minutes                         |
+|      3     |                                     | Display lights to show the time         |
+|      4     |                                     | Display am or pm                        |
+|      5     |                                     |                                         |
+|      6     | Show date and month                 | Display date                            |
+|      7     |                                     | Display month                           |
+|      8     |                                     |                                         |
+|      9     | Place the clock                     | Provide grip to the clock               |
+|     10     |                                     |                                         |
+|     11     | Set time                            | Provide provision to set time           |
+|     12     |                                     | Accept time                             |
+|     13     |                                     | Reset Time                              |
+|     14     |                                     | Set am or pm                            |
+|     15     |                                     |                                         |
+|     16     | Set Alarm                           | Alarm reminder and ringing              |
+|     17     |                                     | Provide provision to set alarm          |
+|     18     |                                     |                                         |
+|     19     | Battery clock                       | Space for the battery in the clock      |
+|     20     |                                     |                                         |
+|     21     | Set date and month                  | Provide provision to set date and month |
+|     22     |                                     | Accept Date                             |
+|     23     |                                     | Accept month                            |
+|     24     |                                     |                                         |
+|     25     | Indication                          | Reminder after each hour                |
+|     26     |                                     | Button to on/off the indicator          |
+|     27     |                                     |                                         |
+|     28     | Proper protection                   | Casing                                  |
+
+***
+
+### _**Activity 02**_
+### Function Tree
+![Screenshot 2022-05-22 225213](https://user-images.githubusercontent.com/105306383/169707594-8a472416-c865-437c-86e6-84dfca3eafb8.png)
+
+***
+
+### _**Activity 03**_
+### Morphological Chart
+![Morpholical Chart](https://user-images.githubusercontent.com/105306383/169707714-d6f1c6fa-62a7-482e-b9bc-2e6144c6af80.jpg)
+
+
+***
+
+
 
