@@ -44,7 +44,8 @@
 
 ### _**Activity 03**_
 ### Morphological Chart
-![Morpholical Chart](https://user-images.githubusercontent.com/105306383/169707714-d6f1c6fa-62a7-482e-b9bc-2e6144c6af80.jpg)
+
+![Morphological chart](https://user-images.githubusercontent.com/105306383/170101307-714e35d3-d09b-4ae6-a0d0-b23199e1838d.jpg)
 
 
 ***
