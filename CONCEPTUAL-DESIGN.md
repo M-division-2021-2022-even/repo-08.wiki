@@ -49,6 +49,22 @@
 
 
 ***
+## Design 01
+### Rack and Pinion
 
+
+![IMG20220525084129_01](https://user-images.githubusercontent.com/105306383/170173132-a66dc5b0-b107-459c-ba57-57cfc6f8a74f.jpg)
+
+## Design 02
+### Chain Mechanism
+![IMG20220525084210_01](https://user-images.githubusercontent.com/105306383/170173457-89229f8e-eb54-41c5-b6d6-ed372365f3bf.jpg)
+
+## Design 03
+### Flip Mechanism
+![IMG20220525084059](https://user-images.githubusercontent.com/105306383/170173690-ff9b1c3c-b3e3-423c-ab07-43a6f9b438ad.jpg)
+
+## Design 04
+### Gear Mechanism
+![IMG20220525090029](https://user-images.githubusercontent.com/105306383/170174140-29d15dce-5ecb-43ea-9db9-fa6c4ffac055.jpg)
 
 
