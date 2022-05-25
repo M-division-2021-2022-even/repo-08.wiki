@@ -1,3 +1,8 @@
+# Need Statement:
+_**Mechanical Clock**_
+
+***
+
 # 1.1 Question and Answer
 
 |SI.NO|                 Questions                    |                    Answer                      |Objective / Function / Constraint |
