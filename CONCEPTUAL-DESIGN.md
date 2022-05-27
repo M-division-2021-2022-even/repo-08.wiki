@@ -9,30 +9,29 @@
 |      2     |                                     | Display minutes                         |
 |      3     |                                     | Display lights to show the time         |
 |      4     |                                     | Display am or pm                        |
-|      5     |                                     |                                         |
+|      5     |                                     | Button to on/off                        |
 |      6     | Show date and month                 | Display date                            |
 |      7     |                                     | Display month                           |
 |      8     |                                     |                                         |
 |      9     | Place the clock                     | Provide grip to the clock               |
 |     10     |                                     |                                         |
 |     11     | Set time                            | Provide provision to set time           |
-|     12     |                                     | Accept time                             |
+|     12     |                                     | Set time                                |
 |     13     |                                     | Reset Time                              |
 |     14     |                                     | Set am or pm                            |
 |     15     |                                     |                                         |
 |     16     | Set Alarm                           | Alarm reminder and ringing              |
-|     17     |                                     | Provide provision to set alarm          |
+|     17     |                                     | Set alarm                               |
 |     18     |                                     |                                         |
-|     19     | Battery clock                       | Space for the battery in the clock      |
-|     20     |                                     |                                         |
-|     21     | Set date and month                  | Provide provision to set date and month |
-|     22     |                                     | Accept Date                             |
-|     23     |                                     | Accept month                            |
-|     24     |                                     |                                         |
-|     25     | Indication                          | Reminder after each hour                |
-|     26     |                                     | Button to on/off the indicator          |
-|     27     |                                     |                                         |
-|     28     | Proper protection                   | Casing                                  |
+|    19      |                                     |                                         |
+|     20     | Set date and month                  | Provide provision to set date and month |
+|     21     |                                     | Set Date                                |
+|     22     |                                     | Set month                               |
+|     23     |                                     |                                         |
+|     24     | Indication                          | Reminder after each hour                |
+|     25     |                                     |                                         |
+|     26     |                                     |                                         |
+|     27     | Proper protection                   | Casing                                  |
 
 ***
 
