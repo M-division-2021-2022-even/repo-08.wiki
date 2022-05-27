@@ -38,7 +38,7 @@
 
 ### _**Activity 02**_
 ### Function Tree
-![Screenshot 2022-05-22 225213](https://user-images.githubusercontent.com/105306383/169707594-8a472416-c865-437c-86e6-84dfca3eafb8.png)
+![function  tree](https://user-images.githubusercontent.com/105168395/170771818-eeea7996-e688-4611-a9b9-e0c2b46554c4.png)
 
 ***
 
