@@ -5,33 +5,34 @@
 
 | **SL.No.** | **Functions from User Perspective** | **Functions from Designer perspective** |
 |------------|-------------------------------------|-----------------------------------------|
-|      1     | Show time                           | Display hours                           |
-|      2     |                                     | Display minutes                         |
-|      3     |                                     | Display lights to show the time         |
-|      4     |                                     | Display am or pm                        |
-|      5     |                                     | Button to on/off                        |
-|      6     | Show date and month                 | Display date                            |
-|      7     |                                     | Display month                           |
-|      8     |                                     |                                         |
-|      9     | Place the clock                     | Provide grip to the clock               |
-|     10     |                                     |                                         |
-|     11     | Set time                            | Provide provision to set time           |
-|     12     |                                     | Set time                                |
-|     13     |                                     | Reset Time                              |
-|     14     |                                     | Set am or pm                            |
-|     15     |                                     |                                         |
-|     16     | Set Alarm                           | Alarm reminder and ringing              |
-|     17     |                                     | Set alarm                               |
-|     18     |                                     |                                         |
-|    19      |                                     |                                         |
-|     20     | Set date and month                  | Provide provision to set date and month |
-|     21     |                                     | Set Date                                |
-|     22     |                                     | Set month                               |
-|     23     |                                     |                                         |
-|     24     | Indication                          | Reminder after each hour                |
-|     25     |                                     |                                         |
+|     1      | Show time                           | Display hours                           |
+|     2      |                                     | Display minutes                         |
+|     3      |                                     | Display lights to show the time         |
+|     4      |                                     | Display am or pm                        |
+|     5      |                                     | Button to on/off                        |
+|     6      |                                     |                                         |
+|     7      | Show date and month                 | Display date                            |
+|     8      |                                     | Display month                           |
+|     9      |                                     |                                         |
+|     10     | Place the clock                     | Provide grip to the clock               |
+|     11     |                                     |                                         |
+|     12     | Set time                            | Provide provision to set time           |
+|     13     |                                     | Set time                                |
+|     14     |                                     | Reset Time                              |
+|     15     |                                     | Set am or pm                            |
+|     16     |                                     |                                         |
+|     17     | Set Alarm                           | Alarm reminder and ringing              |
+|     18     |                                     | Set alarm                               |
+|     19     |                                     |                                         |
+|     20     |                                     |                                         |
+|     21     | Set date and month                  | Provide provision to set date and month |
+|     22     |                                     | Set Date                                |
+|     23     |                                     | Set month                               |
+|     24     |                                     |                                         |
+|     25     | Indication                          | Reminder after each hour                |
 |     26     |                                     |                                         |
-|     27     | Proper protection                   | Casing                                  |
+|     27     |                                     |                                         |
+|     28     | Proper protection                   | Casing                                  |
 
 ***
 
